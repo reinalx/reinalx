@@ -1,0 +1,23 @@
+.github/workflows/snake.yml
+  s_f6aa7e860cdd87::t_56ae6e2dabf995 1-34
+README.md
+  s_f6aa7e860cdd87::t_a21755e5097ac5 1,3,5-19,23,25-31,33,37,39-41,46-81
+assets/banner.svg
+  s_f6aa7e860cdd87::t_64d5b4f1d9bf5a 1-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "28b70774de3ccf0eebe8c11cbf886d7e0307bc04",
+  "prompts": {},
+  "sessions": {
+    "s_f6aa7e860cdd87": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_f6aa7e860cdd87",
+        "model": "unknown"
+      },
+      "human_author": "reinalx <andresrci@ext.inditex.com>"
+    }
+  }
+}
