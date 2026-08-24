@@ -1,0 +1,19 @@
+assets/banner.svg
+  s_00023b905a7217::t_eecbb8f6e90e14 1,67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "6933abfa1b5690ef5d49dbac6594c6f8739dd58b",
+  "prompts": {},
+  "sessions": {
+    "s_00023b905a7217": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_00023b905a7217",
+        "model": "unknown"
+      },
+      "human_author": "reinalx <andresrci@ext.inditex.com>"
+    }
+  }
+}
