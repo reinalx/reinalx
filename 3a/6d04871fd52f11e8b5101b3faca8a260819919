@@ -1,0 +1,19 @@
+assets/banner.svg
+  s_d4f60741ef41a2::t_31f3b3139d935c 66-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "3a6d04871fd52f11e8b5101b3faca8a260819919",
+  "prompts": {},
+  "sessions": {
+    "s_d4f60741ef41a2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_d4f60741ef41a2",
+        "model": "unknown"
+      },
+      "human_author": "reinalx <andresrci@ext.inditex.com>"
+    }
+  }
+}
